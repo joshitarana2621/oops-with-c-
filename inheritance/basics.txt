@@ -88,3 +88,5 @@ Here:
 Parent → Base / Parent class
 Child → Derived / Child class
 public → Mode of inheritance
+
+here first base class constructer will be call first then derived class , for destructer derived first then base class 
