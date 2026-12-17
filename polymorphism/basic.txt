@@ -1,0 +1,14 @@
+polymorphism = many form
+=> ability of any one fuction or operator to work in different ways based on arguments or object involved
+=> mainly two types 1> complie-time/static polymorphism
+                    2> run-time/dynamic polymorphism
+
+1. Complie-time :The compiler decides which function or operation to use during compilation.
+        Function overloading: Allows multiple functions to share the same name with different parameter lists. 
+                              The compiler selects the appropriate overload based on the arguments.
+        Operator overloading: Allows us to use existing operators, such as +, -, and *, with user-defined data types. 
+                              It defines how these operators work with objects of a class.
+
+2. Runtime      :allows a virtual function call to select an implementation based on the object's actual type
+       Function overriding: Occurs when a derived class provides 
+                            its own implementation of a virtual function declared in the base class.
